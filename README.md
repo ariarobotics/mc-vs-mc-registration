@@ -1,16 +1,24 @@
-<h2 align="center">
+<h3 align="center">
   On Maximum Clique and Maximum Consensus Formulations<br>
   in Point Cloud Registration
-</h2>
+</h3>
+
+<p align="center">
+  <a href="https://ariarobotics.github.io/mc-vs-mc-registration/">[Website]</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://ariarobotics.github.io/mc-vs-mc-registration/media/maximum-clique-and-maximum-consensus.mp4">[Video]</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://arxiv.org/abs/2610.27275">[ArXiv]</a>
+</p>
+
+<hr>
 
 <p align="center">
   Abolfazl Babanazari and Kaveh Fathian<br>
   Department of Computer Science, Colorado School of Mines
 </p>
 
-This repository contains the supplementary material for [**On Maximum Clique and Maximum Consensus Formulations in Point Cloud Registration**](https://arxiv.org/abs/2610.27275): interactive examples, a video, and formal proofs in Lean.
-
-[**Paper (arXiv)**](https://arxiv.org/abs/2610.27275) · [**Project website**](https://ariarobotics.github.io/mc-vs-mc-registration/) · [**Video**](https://ariarobotics.github.io/mc-vs-mc-registration/media/maximum-clique-and-maximum-consensus.mp4) · [**Lean proofs**](lean/)
+This repository contains the supplementary material for [**On Maximum Clique and Maximum Consensus Formulations in Point Cloud Registration**](https://arxiv.org/abs/2610.27275).
 
 ## Overview
 
